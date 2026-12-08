@@ -85,45 +85,6 @@
   </tr>
 </table>
 
-# My achievements
-
-<p align="center">
-  <a href="https://github.com/Vishwajeet-Londhe">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=Vishwajeet-Londhe&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=Vishwajeet-Londhe&no-bg=true&row=2&column=6&margin-w=20&margin-h=20">
-      <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=Vishwajeet-Londhe&no-bg=true&no-frame=true&row=2&column=6&margin-w=20&margin-h=20">
-    </picture>
-  </a>
-</p>
-
-# My GitHub Stats and Views
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://streak-stats.demolab.com/?user=Vishwajeet-Londhe&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Vishwajeet-Londhe&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats"/>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwajeet-Londhe&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs"/>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<p align="center">
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/Vishwajeet-Londhe/count.svg" />
-</p>
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Vishwajeet-Londhe&bg_color=ffffff&color=000000&line=ff4df3&point=000000&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
 ![Error](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&duration=80&pause=10&color=00F706FF&center=true&vCenter=true&height=40&lines=Error+404+Not+Found)
 
 </div>
